@@ -1,0 +1,6 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-ALLOW-CACHE:YES
+
+#EXT-X-STREAM-INF:BANDWIDTH=2200000,NAME="1"
+http://line.tvdsz.cc:80/play/live.php?mac=00%3A1A%3A79%3AAB%3AE8%3A88&stream=1745154&extension=m3u8
